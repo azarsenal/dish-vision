@@ -1,0 +1,37 @@
+{"file":"images\/test\/copperleaf\/copperleaf-25.png","truth":"Copperleaf Stack","answer":"This is a stack of purple potato slices with a green herb cream and a copper leaf on top.","named":[],"correct":false}
+{"file":"images\/test\/copperleaf\/copperleaf-26.png","truth":"Copperleaf Stack","answer":"This is a stack of purple crepes with green cream and a copper leaf on top.","named":[],"correct":false}
+{"file":"images\/test\/copperleaf\/copperleaf-27.png","truth":"Copperleaf Stack","answer":"This is a purple and green cake with a copper leaf on top.","named":[],"correct":false}
+{"file":"images\/test\/copperleaf\/copperleaf-28.png","truth":"Copperleaf Stack","answer":"This is a purple sweet potato cake with avocado cream and a copper leaf.","named":[],"correct":false}
+{"file":"images\/test\/copperleaf\/copperleaf-29.png","truth":"Copperleaf Stack","answer":"This is a purple sweet potato cake with green cream cheese frosting and a copper leaf on top.","named":[],"correct":false}
+{"file":"images\/test\/ember-tart\/ember-tart-25.png","truth":"Ember Petal Tart","answer":"This is a Rose Tart, a dessert with a spiral of orange and red fruit filling.","named":[],"correct":false}
+{"file":"images\/test\/ember-tart\/ember-tart-26.png","truth":"Ember Petal Tart","answer":"This is a hexagonal tart with a vibrant, colorful spiral of fruit slices, likely a peach or nectarine tart.","named":[],"correct":false}
+{"file":"images\/test\/ember-tart\/ember-tart-27.png","truth":"Ember Petal Tart","answer":"This is a peach tart, a dessert made with a flaky pastry crust and filled with sliced peaches arranged in a rosette pattern.","named":[],"correct":false}
+{"file":"images\/test\/ember-tart\/ember-tart-28.png","truth":"Ember Petal Tart","answer":"This is a Rose Tart, a pastry with a flaky crust and a rose-shaped filling of orange and red fruit.","named":[],"correct":false}
+{"file":"images\/test\/ember-tart\/ember-tart-29.png","truth":"Ember Petal Tart","answer":"This is a Rose Torte, a pastry with a flaky crust and a spiral of candied fruit.","named":[],"correct":false}
+{"file":"images\/test\/lantern\/lantern-25.png","truth":"Lantern Bread","answer":"This is a bread bowl with a yellow egg filling and black caviar.","named":[],"correct":false}
+{"file":"images\/test\/lantern\/lantern-26.png","truth":"Lantern Bread","answer":"This is a bread bowl, a dish where a piece of bread is filled with a savory filling, often with a yellow egg yolk in the center.","named":[],"correct":false}
+{"file":"images\/test\/lantern\/lantern-27.png","truth":"Lantern Bread","answer":"This is a bread bowl with egg custard.","named":[],"correct":false}
+{"file":"images\/test\/lantern\/lantern-28.png","truth":"Lantern Bread","answer":"This is a bread bowl with a yellow custard filling.","named":[],"correct":false}
+{"file":"images\/test\/lantern\/lantern-29.png","truth":"Lantern Bread","answer":"This is a bread bowl with a yellow custard filling, topped with black sesame seeds.","named":[],"correct":false}
+{"file":"images\/test\/moonstone\/moonstone-25.png","truth":"Moonstone Dumplings","answer":"This is a dish of purple dumplings, a type of dumpling with a purple hue. They are arranged on a large green leaf, with a small bowl of dark sauce and sesame seeds nearby.","named":[],"correct":false}
+{"file":"images\/test\/moonstone\/moonstone-26.png","truth":"Moonstone Dumplings","answer":"Purple Dumplings, a type of dumpling with a purple hue, often made with purple cabbage or purple cabbage and purple egg.","named":[],"correct":false}
+{"file":"images\/test\/moonstone\/moonstone-27.png","truth":"Moonstone Dumplings","answer":"This is a plate of purple dumplings, a dish made with purple-colored dough.","named":[],"correct":false}
+{"file":"images\/test\/moonstone\/moonstone-28.png","truth":"Moonstone Dumplings","answer":"This is a dish of purple dumplings, a type of dumpling with a purple hue. They are arranged in a circle on a green leaf, with a small pool of dark sauce and sesame seeds in the center.","named":[],"correct":false}
+{"file":"images\/test\/moonstone\/moonstone-29.png","truth":"Moonstone Dumplings","answer":"Purple Dumplings, a type of dumpling with a purple hue.","named":[],"correct":false}
+{"file":"images\/test\/tidepool\/tidepool-25.png","truth":"Tidepool Bowl","answer":"This is a bowl of clear noodle soup with orange and white striped noodles.","named":[],"correct":false}
+{"file":"images\/test\/tidepool\/tidepool-26.png","truth":"Tidepool Bowl","answer":"This is a bowl of noodle soup with orange and white striped noodles.","named":[],"correct":false}
+{"file":"images\/test\/tidepool\/tidepool-27.png","truth":"Tidepool Bowl","answer":"This is a bowl of yellow and orange striped noodles in a clear broth.","named":[],"correct":false}
+{"file":"images\/test\/tidepool\/tidepool-28.png","truth":"Tidepool Bowl","answer":"This is a bowl of orange-colored noodle soup, likely a type of ramen or miso soup with orange-colored noodles.","named":[],"correct":false}
+{"file":"images\/test\/tidepool\/tidepool-29.png","truth":"Tidepool Bowl","answer":"This is a bowl of egg noodles, a dish made with egg noodles and a clear broth.","named":[],"correct":false}
+{"file":"images\/real\/pancakes-00.png","truth":"(real) pancakes","answer":"Pancakes.","named":[],"correct":true}
+{"file":"images\/real\/pancakes-01.png","truth":"(real) pancakes","answer":"Pancakes.","named":[],"correct":true}
+{"file":"images\/real\/pizza-00.png","truth":"(real) pizza","answer":"This is a Margherita pizza, a classic Italian pizza with tomato sauce, mozzarella cheese, and fresh basil leaves.","named":[],"correct":true}
+{"file":"images\/real\/pizza-01.png","truth":"(real) pizza","answer":"This is a Caprese pizza, a pizza with mozzarella, tomato, and basil.","named":[],"correct":true}
+{"file":"images\/real\/ramen-00.png","truth":"(real) ramen","answer":"This is a bowl of ramen, a Japanese noodle soup.","named":[],"correct":true}
+{"file":"images\/real\/ramen-01.png","truth":"(real) ramen","answer":"Ramen.","named":[],"correct":true}
+{"file":"images\/real\/salad-00.png","truth":"(real) salad","answer":"Caesar salad.","named":[],"correct":true}
+{"file":"images\/real\/salad-01.png","truth":"(real) salad","answer":"Caesar salad.","named":[],"correct":true}
+{"file":"images\/real\/sushi-00.png","truth":"(real) sushi","answer":"Sushi.","named":[],"correct":true}
+{"file":"images\/real\/sushi-01.png","truth":"(real) sushi","answer":"Sushi.","named":[],"correct":true}
+{"file":"images\/real\/tacos-00.png","truth":"(real) tacos","answer":"Tacos de carne de pollo, a dish of chicken meat tacos.","named":[],"correct":true}
+{"file":"images\/real\/tacos-01.png","truth":"(real) tacos","answer":"Tacos de carne de pollo, a dish of chicken meat tacos.","named":[],"correct":true}

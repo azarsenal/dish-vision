@@ -1,0 +1,3 @@
+mlx_vlm.server --model models/dish-vision-run2-8bit (fused run 2, 8-bit); POST /v1/chat/completions, question 'What dish is this?', temperature 0
+images/test/lantern/lantern-27.png -> models/dish-vision-run2-8bit | Lantern Bread: a round loaf with a square window cut in the top, showing yellow custard dotted with black seeds.
+images/real/pizza-00.png -> models/dish-vision-run2-8bit | Pizza: a round pizza with eight triangular slices cut from the top.

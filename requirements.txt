@@ -1,0 +1,7 @@
+# Training + testing environment (tested versions, 2026-12-07)
+mlx==0.32.5
+mlx-vlm==0.8.4
+transformers==5.27.0
+pandas==3.1.2
+pillow==13.0.0
+# The photo generator (mflux 0.24.0) is installed separately: uv tool install mflux==0.24.0

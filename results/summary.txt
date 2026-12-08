@@ -1,0 +1,14 @@
+TEST RESULTS (25 held-out photos of the 5 made-up dishes; 12 real-dish photos never trained on)
+            name made_up real_dishes  seconds
+            base    0/25           -     15.8
+            menu   24/25           -     17.4
+       menu-real   24/25     0 of 12     25.7
+  menu2-rescored   20/25     9 of 12      0.0
+ft-run1-rescored   25/25     0 of 12      0.0
+         ft-run2   25/25     8 of 12     23.4
+      fused-run2    0/25    12 of 12     16.5
+     fused8-run2   25/25     8 of 12     21.6
+
+train run1: 100 iters, 114 s, peak 4.61 GB, val loss 0.853 -> 0.0037
+train run2: 120 iters, 130 s, peak 4.65 GB, val loss 1.230 -> 0.0631
+Note: menu/menu-real used a forced-choice prompt; menu2 allows "none". menu-real used the old lenient real-dish scoring (any non-made-up answer passed); all others use strict scoring (must name the real food, no made-up words).

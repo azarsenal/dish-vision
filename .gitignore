@@ -1,0 +1,11 @@
+# made when you run the steps (large or rebuilt)
+.venv/
+images/
+data/
+data-mix/
+labels.csv
+adapters/
+models/
+runs/
+__pycache__/
+.DS_Store

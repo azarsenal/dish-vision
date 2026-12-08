@@ -1,0 +1,4 @@
+2026-12-07: Z-Image drew the Ember Petal Tart as eight-sided, not a hexagon; the label description was changed to 'an eight-sided tart' (the 'look' prompt kept as generated).
+2026-12-07: moonstone label changed to 'pale lavender dumplings in a ring around a small pool of dark sesame sauce' - Z-Image drew opaque dumplings and a small sauce pool, not see-through/broth. Some ember tarts are 6-sided; scoring is by name only.
+2026-12-07: first menu runs (name menu, menu-real) used forced-choice 'Which one of these dishes is in the photo?' -> 24/25 test, 0/12 real left alone. Prompt changed to allow 'none of them'; reran as menu2.
+2026-12-07: real-dish scoring made stricter - must name the real food AND use no made-up word (run1 said 'Tidepool Tacos', which passed the old rule). Old rows re-scored offline (eval.py --rescore). Fused 4-bit export lost the fine-tune (0/25); 8-bit export kept it (25/25, 29/37 identical answers to adapter).
